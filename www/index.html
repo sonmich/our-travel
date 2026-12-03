@@ -137,6 +137,15 @@ body {padding: 10px;}
 .slide-btn {width: 38px;height: 38px;}
 .fullscreen-content {max-width: 100vw;max-height: 90vh;}}
 
+/* =========================도시별 상세 여행 콘텐츠========================= */
+.destination-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px;}
+.destination-card {padding:16px;background:#0f172a;border:1px solid #334155;border-radius:12px;scroll-margin-top:20px;}
+.destination-card h3 {font-size:16px;color:#fbbf24;margin-bottom:8px;}
+.destination-card p {font-size:14px;line-height:1.8;color:#cbd5e1;margin-bottom:8px;}
+.destination-card .travel-tip {padding-top:8px;border-top:1px solid #334155;color:#e2e8f0;}
+.content-note {margin-top:16px;padding:14px;background:#172554;border-left:3px solid #f59e0b;border-radius:6px;color:#dbeafe;font-size:13px;line-height:1.8;}
+@media (max-width:700px) {.destination-grid {grid-template-columns:1fr;}.destination-card {padding:14px;}}
+
 /* =========================여행 안내 및 사이트 정보========================= */
 .travel-info {margin-top: 28px;padding: 24px;background: #1e293b;border: 1px solid #334155;border-radius: 14px;line-height: 1.8;color: #e2e8f0;}
 .travel-info h1 {font-size: 24px;color: #fff;margin-bottom: 12px;}
@@ -189,6 +198,20 @@ body {padding: 10px;}
 <div class="legend-item" data-id="miyakojima" onclick="openModalById('miyakojima')" style="--spot-color:#A2845E;"><div class="legend-color"></div><span class="legend-name">미야코지마</span></div>
 </div>
 
+
+<section class="travel-info" id="travelPrep"><h1>여행 준비</h1><p>출국 전 필수 서류부터 현지 이동 수단·운전 규칙까지 일본 여행 출발 전 미리 챙겨야 할 안내입니다.</p><div class="destination-grid">
+<article class="destination-card"><h3>일본 렌터카 여행 가이드</h3><p>국제면허·보험·운전 규칙·지역별 팁</p><p><a href="rental-car.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+</div></section>
+
+<section class="travel-info" id="regionalGuides"><h1>지역별 상세 여행 가이드</h1><p>도시별 관광 포인트, 이동 방법, 추천 일정과 여행 시기를 별도 페이지에서 확인할 수 있습니다.</p><div class="destination-grid">
+<article class="destination-card"><h3>삿포로 여행 가이드</h3><p>삿포로 시내와 오타루 근교</p><p><a href="sapporo.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+<article class="destination-card"><h3>도쿄 여행 가이드</h3><p>도심 명소와 근교 이동</p><p><a href="tokyo.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+<article class="destination-card"><h3>오사카·고베 여행 가이드</h3><p>먹거리, 항구도시, 간사이 동선</p><p><a href="kansai.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+<article class="destination-card"><h3>후쿠오카·유후인·사가 여행 가이드</h3><p>도시 여행과 온천·도자기</p><p><a href="north-kyushu.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+<article class="destination-card"><h3>나가사키·구마모토·가고시마 여행 가이드</h3><p>역사, 화산, 규슈 종단</p><p><a href="south-kyushu.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+<article class="destination-card"><h3>미야코지마 여행 가이드</h3><p>바다와 드라이브 중심의 섬 여행</p><p><a href="miyakojima.html" style="color:#fbbf24">상세 가이드 보기 →</a></p></article>
+</div></section>
+
 <!-- 한국어 안내 섹션 -->
 <section class="travel-info" id="infoKo" aria-labelledby="travel-info-title-ko">
   <h1 id="travel-info-title-ko">일본여행지도 – 도시별 여행 정보</h1>
@@ -203,6 +226,73 @@ body {padding: 10px;}
     <li>열리는 창에서 해당 도시의 사진과 영상을 확인합니다.</li>
     <li>좌우 화살표로 등록된 미디어를 넘겨볼 수 있으며, 사진은 선택하여 크게 볼 수 있습니다.</li>
   </ul>
+
+  <h2>지역별 여행 가이드</h2>
+  <p>아래 내용은 지도에 등록된 도시를 이해하고 여행 동선을 구상할 때 참고할 수 있도록 정리한 지역별 안내입니다. 각 지역의 사진과 영상은 도시를 선택해 확인할 수 있으며, 방문 목적과 여행 기간에 따라 관심 있는 장소를 골라 일정을 구성해 보세요.</p>
+
+  <div class="destination-grid">
+    <article class="destination-card" id="guide-sapporo">
+      <h3>삿포로 · 홋카이도</h3>
+      <p>삿포로는 홋카이도 여행의 출발점으로 삼기 좋은 도시입니다. 도심에서는 오도리공원과 스스키노 일대를 둘러볼 수 있고, 도시 밖으로 이동하면 도야호와 비에이·후라노처럼 자연 풍경을 즐길 수 있는 지역으로 여행 범위를 넓힐 수 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 겨울에는 눈과 추위에 대비한 신발과 방한복을 준비하고, 교외 관광을 계획한다면 대중교통 운행 간격과 이동 시간을 미리 확인하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-tokyo">
+      <h3>도쿄 · 간토</h3>
+      <p>도쿄는 지역마다 분위기가 달라 한 번의 여행으로 모든 곳을 둘러보기보다 관심사에 따라 구역을 나누어 방문하는 편이 효율적입니다. 아사쿠사에서는 전통적인 거리 풍경을, 시부야와 신주쿠에서는 대도시의 활기와 쇼핑·문화 공간을 경험할 수 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 하루 일정은 같은 철도 노선이나 인접한 지역을 중심으로 묶고, 환승 횟수와 역 내부 이동 거리도 고려하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-shizuoka">
+      <h3>시즈오카 · 후지산 주변</h3>
+      <p>시즈오카현은 후지산을 조망할 수 있는 장소와 차밭, 해안 풍경으로 잘 알려져 있습니다. 날씨와 구름의 양에 따라 후지산이 보이는 정도가 달라지므로 전망을 목적으로 방문한다면 일정에 여유를 두는 것이 좋습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 후지산 전망 장소는 서로 거리가 있을 수 있습니다. 방문 지점을 먼저 정하고 열차·버스 또는 렌터카 중 적합한 이동 수단을 비교하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-osaka">
+      <h3>오사카 · 간사이</h3>
+      <p>오사카는 도톤보리와 난바의 먹거리·상점가, 오사카성 주변의 역사·공원 공간 등 서로 다른 매력을 함께 즐길 수 있는 도시입니다. 교토와 나라 등 간사이의 다른 지역으로 이동하는 거점으로도 활용할 수 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 도톤보리와 난바는 도보로 함께 둘러보기 좋지만, 교토·나라를 같은 날 방문하려면 이동 시간을 충분히 확보하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-kobe">
+      <h3>고베 · 항구와 산의 도시</h3>
+      <p>고베는 항구와 산이 가까이 있는 도시로, 해안 지역과 기타노 일대, 롯코산 주변 등 다양한 풍경을 즐길 수 있습니다. 고베의 음식과 카페, 쇼핑을 함께 계획하면 도심 산책 중심의 일정을 구성하기 좋습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 해안 지역과 산侧 관광지는 고도 차이와 이동 방식이 다르므로 같은 날 방문할 경우 교통편을 미리 확인하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-fukuoka">
+      <h3>후쿠오카 · 규슈 북부</h3>
+      <p>후쿠오카는 규슈 여행의 관문 역할을 하는 도시입니다. 하카타역과 텐진을 중심으로 쇼핑과 식사를 즐길 수 있고, 나카스 주변에서는 강변 야경과 포장마차 문화를 살펴볼 수 있습니다. 주변 지역으로 이동하기에도 편리한 출발점입니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 도심 일정과 근교 당일치기 일정을 구분하고, 공항·하카타역·숙소 사이의 이동 동선을 먼저 정리해 보세요.</p>
+    </article>
+    <article class="destination-card" id="guide-saga">
+      <h3>사가 · 온천과 도자기 문화</h3>
+      <p>사가현은 우레시노와 다케오 등 온천 지역, 아리타와 이마리 등 도자기 문화로 알려져 있습니다. 대도시 중심의 여행과는 다른 차분한 분위기를 경험하고 싶을 때 일정에 포함하기 좋은 지역입니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 관광지가 여러 지역에 흩어져 있으므로 방문할 온천이나 도자기 마을을 먼저 선택하고 버스·철도 시간표를 확인하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-yufuin">
+      <h3>유후인 · 온천 휴양</h3>
+      <p>유후인은 유후다케 산의 풍경과 긴린코 호수, 온천 료칸으로 유명한 휴양지입니다. 중심 거리에서는 상점과 카페를 둘러볼 수 있으며, 숙소에서 온천과 식사를 즐기는 여유로운 일정도 잘 어울립니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 당일 방문인지 숙박인지에 따라 일정이 크게 달라집니다. 료칸을 이용한다면 체크인 시간과 식사 제공 시간을 예약 전에 확인하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-nagasaki">
+      <h3>나가사키 · 항구와 역사</h3>
+      <p>나가사키는 항구를 중심으로 국제 교류의 역사가 남아 있는 도시입니다. 언덕 지형과 항구 전망, 역사 관련 장소를 함께 둘러볼 수 있으며, 하우스텐보스처럼 별도의 시간을 배정해 방문할 만한 관광지도 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 언덕과 계단이 있는 구역이 있으므로 걷는 거리와 경사를 고려해 일정을 구성하고, 시내와 하우스텐보스 이동 시간을 따로 계산하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-kumamoto">
+      <h3>구마모토 · 구마모토성과 아소</h3>
+      <p>구마모토는 구마모토성과 지역 캐릭터 쿠마몬으로 잘 알려져 있습니다. 도시 관광과 함께 아소 지역의 넓은 초원과 화산 지형을 둘러보면 도심과 자연을 함께 경험할 수 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 아소 지역은 목적지에 따라 대중교통만으로 이동하기 어려울 수 있습니다. 렌터카 이용 여부와 도로·관광시설 운영 정보를 출발 전에 확인하세요.</p>
+    </article>
+    <article class="destination-card" id="guide-kagoshima">
+      <h3>가고시마 · 사쿠라지마</h3>
+      <p>가고시마는 긴코만 건너편의 사쿠라지마를 바라볼 수 있는 남규슈의 도시입니다. 시내 전망 명소와 정원, 항구 주변을 둘러보고 사쿠라지마를 방문하는 일정으로 구성할 수 있습니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 사쿠라지마 방문 시 페리 운항과 현지 버스 정보를 확인하고, 화산 활동에 따른 안내와 출입 제한을 반드시 따르세요.</p>
+    </article>
+    <article class="destination-card" id="guide-miyakojima">
+      <h3>미야코지마 · 오키나와의 섬</h3>
+      <p>미야코지마는 투명한 바다와 산호초, 해변 풍경으로 유명한 섬입니다. 해변과 전망 장소를 둘러보거나 스노클링 등 해양 활동을 즐기는 여행에 어울립니다. 섬 곳곳의 풍경을 감상하는 드라이브 일정도 많이 계획합니다.</p>
+      <p class="travel-tip"><strong>여행 계획 팁:</strong> 대중교통 선택지가 제한적일 수 있어 렌터카 등 이동 수단을 미리 준비하는 것이 좋습니다. 해양 활동은 기상·파도·현지 안전 안내를 우선 확인하세요.</p>
+    </article>
+  </div>
+  <div class="content-note">여행 정보는 일반적인 지역 소개를 위한 참고 자료입니다. 교통편, 요금, 영업시간, 시설 운영 여부와 안전 관련 안내는 변경될 수 있으므로 실제 방문 전 각 지자체·교통기관·관광시설의 공식 정보를 확인하시기 바랍니다. 사진과 영상은 각 도시의 팝업에서 확인할 수 있습니다.</div>
 
   <h2>정보 이용 안내</h2>
   <p>이 사이트는 개인이 일본 여행을 기록하고 여행지 정보를 공유하기 위해 운영하는 참고용 페이지입니다. 사진·영상과 소개 내용은 개인 경험 및 수집한 자료를 바탕으로 구성되며, 교통편·영업시간·요금·시설 운영 여부 등은 변경될 수 있습니다. 실제 여행 전에는 해당 시설이나 공식 기관의 최신 안내를 확인하시기 바랍니다.</p>
@@ -231,6 +321,24 @@ body {padding: 10px;}
     <li>Use the left and right arrows to browse media, and click any photo or video to view it in full screen.</li>
   </ul>
 
+  <h2>Destination Guides</h2>
+  <p>The following summaries introduce the destinations shown on the map and can help you start planning a route. Select places according to your interests and travel time, then check current transport and facility information before setting out.</p>
+  <div class="destination-grid">
+    <article class="destination-card"><h3>Sapporo · Hokkaido</h3><p>Sapporo is a convenient base for exploring Hokkaido. The city offers urban attractions around Odori Park and Susukino, while trips beyond the city can include Lake Toya and the landscapes of Biei and Furano.</p><p class="travel-tip"><strong>Planning tip:</strong> In winter, prepare for snow and cold weather. Check transport frequency and journey times before visiting rural areas.</p></article>
+    <article class="destination-card"><h3>Tokyo · Kanto</h3><p>Tokyo has distinct neighborhoods, so it is often easier to explore by area rather than trying to cover the entire city at once. Asakusa offers traditional streetscapes, while Shibuya and Shinjuku are known for contemporary city life, shopping, and entertainment.</p><p class="travel-tip"><strong>Planning tip:</strong> Group nearby places or destinations along the same rail line, and allow time for transfers and walking inside large stations.</p></article>
+    <article class="destination-card"><h3>Shizuoka · Mt. Fuji Area</h3><p>Shizuoka Prefecture is known for views of Mt. Fuji, tea fields, and coastal scenery. Visibility of the mountain depends on weather and cloud conditions, so keep some flexibility in your schedule if the view is a priority.</p><p class="travel-tip"><strong>Planning tip:</strong> Viewpoints can be spread across a wide area. Choose your stops first, then compare rail, bus, and rental-car options.</p></article>
+    <article class="destination-card"><h3>Osaka · Kansai</h3><p>Osaka combines the food and shopping streets around Dotonbori and Namba with historic and green spaces around Osaka Castle. It can also serve as a base for visits to other Kansai destinations such as Kyoto and Nara.</p><p class="travel-tip"><strong>Planning tip:</strong> Dotonbori and Namba are easy to combine on foot, but allow sufficient travel time for day trips to Kyoto or Nara.</p></article>
+    <article class="destination-card"><h3>Kobe · Port and Mountain Views</h3><p>Kobe sits between the sea and the mountains. Visitors can explore the waterfront, the Kitano district, and the Mt. Rokko area, while adding local food, cafes, and shopping to a city-walking itinerary.</p><p class="travel-tip"><strong>Planning tip:</strong> The waterfront and mountain areas involve different routes and elevation changes. Check transport before combining them in one day.</p></article>
+    <article class="destination-card"><h3>Fukuoka · Northern Kyushu</h3><p>Fukuoka is a major gateway to Kyushu. Hakata and Tenjin are convenient areas for shopping and dining, while the Nakasu area is known for riverside night scenery and food stalls.</p><p class="travel-tip"><strong>Planning tip:</strong> Plan city activities separately from day trips, and map out transfers between the airport, Hakata Station, and your accommodation.</p></article>
+    <article class="destination-card"><h3>Saga · Hot Springs and Ceramics</h3><p>Saga Prefecture is associated with hot spring areas such as Ureshino and Takeo, as well as ceramics around Arita and Imari. It offers a quieter alternative to a city-focused itinerary.</p><p class="travel-tip"><strong>Planning tip:</strong> Attractions are spread across the prefecture. Select the hot spring town or pottery area you want to visit and check local bus and rail schedules.</p></article>
+    <article class="destination-card"><h3>Yufuin · Hot Spring Retreat</h3><p>Yufuin is known for its views of Mt. Yufu, Lake Kinrin, and traditional hot spring inns. Visitors can browse shops and cafes along the main street or spend more time relaxing at an accommodation.</p><p class="travel-tip"><strong>Planning tip:</strong> A day visit and an overnight stay require different schedules. If staying at a ryokan, confirm check-in and meal times in advance.</p></article>
+    <article class="destination-card"><h3>Nagasaki · Harbor and History</h3><p>Nagasaki preserves a history of international exchange around its harbor. Visitors can enjoy hillside views and historical sites, or set aside additional time for destinations such as Huis Ten Bosch.</p><p class="travel-tip"><strong>Planning tip:</strong> Some areas have steep streets and stairs. Consider walking distance and elevation, and plan separate travel time for Huis Ten Bosch.</p></article>
+    <article class="destination-card"><h3>Kumamoto · Castle and Aso</h3><p>Kumamoto is known for Kumamoto Castle and the mascot Kumamon. A visit can combine city attractions with the grasslands and volcanic landscapes of the Aso area.</p><p class="travel-tip"><strong>Planning tip:</strong> Some Aso destinations can be difficult to reach using public transport alone. Check rental-car options, road conditions, and attraction operations before departure.</p></article>
+    <article class="destination-card"><h3>Kagoshima · Sakurajima</h3><p>Kagoshima offers views of Sakurajima across Kinko Bay. A city itinerary can include viewpoints, gardens, and the waterfront, with a separate visit to the volcanic island.</p><p class="travel-tip"><strong>Planning tip:</strong> Check ferry and local bus information before visiting Sakurajima, and always follow current volcanic activity notices and access restrictions.</p></article>
+    <article class="destination-card"><h3>Miyakojima · Okinawa Islands</h3><p>Miyakojima is known for clear water, coral reefs, and beaches. It is suited to coastal sightseeing and marine activities such as snorkeling, as well as scenic drives around the island.</p><p class="travel-tip"><strong>Planning tip:</strong> Public transport options may be limited, so arrange suitable transportation in advance. Check weather, sea conditions, and local safety guidance before water activities.</p></article>
+  </div>
+  <div class="content-note">These summaries are general travel references. Transport, prices, opening hours, facility operations, and safety conditions may change. Check official local-government, transport-operator, and attraction information before visiting.</div>
+
   <h2>Disclaimer & Usage Notice</h2>
   <p>This website is a personal reference page created to document travel memories and share destination information across Japan. Photos, videos, and descriptions are based on personal experiences and collected materials. Transportation schedules, business hours, fees, and facility operations are subject to change—please check official sources for the latest updates before traveling.</p>
   <p>The information provided on this page is for reference only to assist with trip planning and does not guarantee the availability or quality of any specific product, service, or venue.</p>
@@ -244,12 +352,14 @@ body {padding: 10px;}
 </section>
 
 <footer class="site-footer" id="footerKo">
+  <p><a href="about.html">사이트 소개</a> | <a href="privacy.html">개인정보처리방침</a> | <a href="contact.html">연락처</a> | <a href="sitemap.html">사이트맵</a></p>
   <div>일본여행지도 | 개인 여행 정보 페이지</div>
   <div><a href="#travel-info-title-ko">사이트 안내</a><a href="#privacyKo">개인정보 및 쿠키 안내</a></div>
   <div>여행 정보는 방문 전 공식 안내를 통해 최신 내용을 확인해 주세요.</div>
 </footer>
 
 <footer class="site-footer" id="footerEn" style="display:none;">
+  <p><a href="about.html">About</a> | <a href="privacy.html">Privacy Policy</a> | <a href="contact.html">Contact</a> | <a href="sitemap.html">Sitemap</a></p>
   <div>Japan Travel Map | Personal Travel Information Page</div>
   <div><a href="#travel-info-title-en">About This Site</a><a href="#privacyEn">Privacy & Cookie Notice</a></div>
   <div>Please verify the latest travel details through official sources before your trip.</div>
